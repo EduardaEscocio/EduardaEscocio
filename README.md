@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **University Projects**
 
-- 🌱 I’m currently learning **UI/UX designer, CyberSecurity**
+- 🌱 I’m currently learning **UI/UX designer, User Psichology**
 
 - 📫 How to reach me **dudaescocio@gmail.com**
 
