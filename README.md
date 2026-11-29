@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Maria Eduarda 🌸 </h1>
 <h3 align="center">A Engineer Software student in UFC - Federal University of Ceará</h3>
 
-- 🔭 I’m currently working on **University Projects**
+- 🔭 I’m currently working on **Sistema Monere**
 
-- 🌱 I’m currently learning **UI/UX designer, User Psichology**
+- 🌱 I’m currently learning **UI/UX designer, User Psichology, Front-End Skills**
 
 - 📫 How to reach me **dudaescocio@gmail.com**
 
